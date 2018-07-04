@@ -39,3 +39,5 @@ Root
  * User training log with detailed information
  * private toggle button
  * training type log
+
+![Training Log](https://github.com/langerkirill/Streamline/blob/master/Component%20Images/Training.png?raw=true)
