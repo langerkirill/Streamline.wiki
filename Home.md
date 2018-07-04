@@ -4,3 +4,7 @@ Welcome to the Streamline wiki!
 Root
 * App
  1. NavBar
+ 2. MainPage
+
+# NavBar
+ * Homepage
