@@ -7,4 +7,14 @@ Root
  2. MainPage
 
 # NavBar
- * Homepage
+ * Homepage - Session Buttons
+ * Dashboard
+ * Training
+ * Challenges
+ * User Account Info
+
+# New Session
+ * Login Options
+ 
+
+* HomePage
