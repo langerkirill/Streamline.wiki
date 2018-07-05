@@ -1,7 +1,7 @@
 {
-  entities: {
-    users: {
-      1: {
+entities: {
+users: {
+    1: {
         id: 1,
         username: "fitguy5",
         workout_id: 2,
