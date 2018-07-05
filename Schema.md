@@ -10,8 +10,9 @@
 |   |   |   | friend_id            | integer | association to friends                                      |
 |   |   |   |                      | integer | has many challenge registers                                |
 |   |   |   |                      | integer | user has many comments                                      |
+|   |   |   | img_url              | string  | user has an image                                           |
 |   |   |   |                      |         |                                                             |
-|   |   |   | **Saving Workouts**      |         |                                                             |
+|   |   |   | **Saving Workouts**  |         |                                                         |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | workout_id           | integer | not null presence true unique true foreign key for users    |
 |   |   |   | type                 | string  | string representing biking or running or skiing             |
