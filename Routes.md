@@ -47,12 +47,12 @@
 
 # **Frontend**
 
-/ - (new session)
-/login
-/signup
-/dashboard
-/user/user_id
-/user/user_id/training/log
-/challenges
-/upload/manual
-/routes/new
+* / - (new session)
+* /login
+* /signup
+* /dashboard
+* /user/user_id
+* /user/user_id/training/log
+* /challenges
+* /upload/manual
+* /routes/new
