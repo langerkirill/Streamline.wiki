@@ -1,6 +1,6 @@
 |   |   |   |                      |         |                                                             |
 |---|---|---|----------------------|---------|-------------------------------------------------------------|
-|   |   |   | Users                |         |                                                             |
+|   |   |   | **Users**                |         |                                                             |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | user_id              | integer | not null presence true unique true                          |
 |   |   |   | username             | string  | not null presence true unique true                          |
@@ -11,7 +11,7 @@
 |   |   |   |                      | integer | has many challenge registers                                |
 |   |   |   |                      | integer | user has many comments                                      |
 |   |   |   |                      |         |                                                             |
-|   |   |   | Saving Workouts      |         |                                                             |
+|   |   |   | **Saving Workouts**      |         |                                                             |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | workout_id           | integer | not null presence true unique true foreign key for users    |
 |   |   |   | type                 | string  | string representing biking or running or skiing             |
@@ -23,24 +23,24 @@
 |   |   |   | workout_date         | date    | date representing workouts                                  |
 |   |   |   |                      | integer | has_many comments                                           |
 |   |   |   |                      |         |                                                             |
-|   |   |   | Bonus Challenges     |         |                                                             |
+|   |   |   | **Bonus Challenges**     |         |                                                             |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | challenge_id         | integer | integer not null unique true                                |
 |   |   |   | title                | string  | string describing the challenge                             |
 |   |   |   | body                 | string  | string describing the challenge                             |
 |   |   |   | register_id          | integer | belongs_to user                                             |
 |   |   |   |                      |         |                                                             |
-|   |   |   | Workout Stats/Totals |         |                                                             |
+|   |   |   | **Workout Stats/Totals** |         |                                                             |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | workout_stats_id     | integer | integer not null unique true                                |
 |   |   |   |                      |         |                                                             |
-|   |   |   | Bonus: Friends       |         |                                                             |
+|   |   |   | **Bonus: Friends**       |         |                                                             |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | friend_id            | integer | integer of friend that links to user                        |
 |   |   |   | friend_name          | string  | string representing the name of the friend                  |
 |   |   |   |                      | integer | has many workouts                                           |
 |   |   |   |                      |         |                                                             |
-|   |   |   | Workout Comments     |         |                                                             |
+|   |   |   | **Workout Comments**     |         |                                                             |
 |   |   |   | comment_id           | integer | integer not null unique true                                |
 |   |   |   | title                | string  | description of workout                                      |
 |   |   |   | body                 | string  | description of workout                                      |
