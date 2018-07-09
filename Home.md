@@ -5,3 +5,5 @@ Welcome to the Streamline wiki!
 [Routes](https://github.com/langerkirill/Streamline/wiki/Routes)
 
 [Schema](https://github.com/langerkirill/Streamline/wiki/Schema)
+
+[MVP List](https://github.com/langerkirill/Streamline/wiki/MVP-List)
