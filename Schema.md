@@ -1,6 +1,6 @@
-|   |   |   |                      |         |                                                             |
+
 |---|---|---|----------------------|---------|-------------------------------------------------------------|
-|   |   |   | **Users**                |         |                                                             |
+|   |   |   | **Users**                |         |                                                         |
 |   |   |   | Column Name          | Data    | Detail                                                      |
 |   |   |   | user_id              | integer | not null presence true unique true                          |
 |   |   |   | username             | string  | not null presence true unique true                          |
