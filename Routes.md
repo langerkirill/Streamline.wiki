@@ -15,24 +15,19 @@
 
 ## User Page:
 * User workouts: GET api/workouts
-* Workout images: GET api/workouts/images
-* Following: GET api/user/friends
+* Following: GET api/user/follows
 
 ## Dashboard:
 * Workouts Feed: GET api/user/friends/workouts
 * Challenges: GET api/challenges
-* User Bike workouts: GET api/workouts/bike/(user_id)
-* User Run workouts: GET api/workouts/run/(user_id)
-* User Swim workouts: GET api/workouts/swim/(user_id)
+* User Workouts: GET api/workouts/
 
 ## Kudos:
-* Give a workout Kudos: POST api/workout/user_id/kudos
+* Give a workout Kudos: POST api/workout/kudos/
 * See Kudos on workout: GET api/user/workouts/kudos
 
 ## Training:
-* User Bike workouts: GET api/workouts/bike/(user_id)
-* User Run workouts: GET api/workouts/run/(user_id)
-* User Multi-Sport workouts: GET api/workouts/(user_id)
+* User Bike workouts: GET api/workouts/:user_id
 
 ## Explore:
 * Run map: GET api/map/segments/run (request based on google map API?)
