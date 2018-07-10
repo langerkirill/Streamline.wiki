@@ -5,7 +5,6 @@
         id: 1,
         username: "fitguy5",
         workout_id: 2,
-        friend_id: 2,
          }...
       },
     workouts: {
