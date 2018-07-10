@@ -18,6 +18,7 @@ Streamline is a Strava clone that allows users to create workout routes and save
 ## 6. Bonuses: (Friends, Friend Workouts on News Feed + styling)
 2 days (7/18/2018 - 7/19/2018)
 
+**MVP LIST**
 * Creating Routes
 * Saving Workouts
 * Workout Feed
