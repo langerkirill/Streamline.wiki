@@ -6,7 +6,6 @@
         username: "fitguy5",
         workout_id: 2,
         friend_id: 2,
-        image_url:”www.icanrun.com”
          }...
       },
     workouts: {
