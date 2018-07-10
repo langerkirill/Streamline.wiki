@@ -1,6 +1,6 @@
 
 # **HTML**
-* Root to: GET api/new_session
+* Root to: GET static_pages#home
 
 # **Api Endpoints**
 
@@ -11,7 +11,6 @@
 ## New User / Sign Up:
 * User Page: GET api/user(user_id)
 * Sign Up: POST api/users
-* Delete Account: DELETE api/user(user_id)
 
 ## User Page:
 * User workouts: GET api/workouts
@@ -24,10 +23,10 @@
 
 ## Kudos:
 * Give a workout Kudos: POST api/workout/kudos/
-* See Kudos on workout: GET api/user/workouts/kudos
+* See Kudos on workout: GET api/workouts/kudos/
 
 ## Training:
-* User Bike workouts: GET api/workouts/:user_id
+* User Workouts: GET api/workouts/:user_id
 
 ## Explore:
 * Run map: GET api/map/segments/run (request based on google map API?)
@@ -38,7 +37,7 @@
 
 ## Manual Workout Entry:
 * Enter a workout: POST api/user/workouts
-* Create a route: POST api/map/segments (google maps?)
+* Create a route: POST api/routes/new (google maps?)
 
 # **Frontend**
 
