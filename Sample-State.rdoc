@@ -7,30 +7,43 @@
         workout_id: 2,
         friend_id: 2,
         image_url:”www.icanrun.com”
+         }...
       },
-      workout: {
+    workouts: {
+      1: {
         id: 1,
         type: "biking",
         duration: 25 minutes,
-        Location lat: 23.4,
-        Location long: 52.5,
         Miles: 16.5,
-        friend_workout_id: 2,
         workout_date: Date,
-      }...,
+         }...
+      }
+    routes: {
+      1: {
+        id: 1,
+        start: [44.968046, -94.420307],
+        end: [33.755787, -116.359998]
+         }...
+      }
     challenges: {
+      1: {
         id: 1,
         title: “Run up a hill”,
         body: “Do it fast and tell friends”,
         register_id: 11
-      },...
-    workoutComments: {
+          }...
+      }
+    Comments: {
+      1: {
         id: 1,
         body: “You suck!”,
         user_comment: 2,
         workout_id: 2
-      },...
-  Session { currentUserId: 22 }
+         }...
+      }
+    Session: { 
+        currentUserId: 22 }
+   }
 }
 
 
