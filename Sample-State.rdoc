@@ -12,7 +12,7 @@
         id: 1,
         type: "biking",
         duration: 25 minutes,
-        Miles: 16.5,
+        miles: 16.5,
         workout_date: Date,
          }...
       }
