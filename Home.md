@@ -8,4 +8,4 @@ Welcome to the Streamline wiki!
 
 [Sample State](https://github.com/langerkirill/Streamline/wiki/Sample-State)
 
-
+[MVP List and Timeline](https://github.com/langerkirill/Streamline/wiki/MVP-List---Timeline)
