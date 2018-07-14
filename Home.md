@@ -6,6 +6,6 @@ Welcome to the Streamline wiki!
 
 [Schema](https://github.com/langerkirill/Streamline/wiki/Schema)
 
-[MVP List](https://github.com/langerkirill/Streamline/wiki/MVP-List)
-
 [Sample State](https://github.com/langerkirill/Streamline/wiki/Sample-State)
+
+
